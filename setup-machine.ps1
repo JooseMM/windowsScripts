@@ -108,6 +108,7 @@ function Set-Example {
     Set-Content -Path "$CURRENT_PATH\schemes-example.json" -Value $schemes
 
     Write-Output "Take what you need from 'keybindings-example' and 'schemes-example' files and paste it into your powershell settings file"
+    Write-Output "Usually is located at %LOCALAPPDATA%\Packages\Microsoft.WindowsTerminal_<GUID>\LocalState\settings.json"
 }
 
 # Install needed programs
